@@ -1,0 +1,49 @@
+.bio__list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.bio__item {
+  display: flex;
+  gap: 10px;
+  background-color: #fff;
+  align-items: center;
+  box-shadow: 5px 5px 10px #ccc;
+  transition: all 0.3s ease 0s;
+}
+.bio__item:hover {
+  box-shadow: 5px 10px 15px #78f7fd;
+}
+/* it is a special structure for image usage,
+ it allows to make image responsive without using straight width and hight
+ calc(161 / 1920 * 100%) - it is a math to calculate the ratio of the image in pervent,
+the padding determines the size of the image
+ */
+.bio__image {
+  position: relative;
+  padding: calc(161 / 1920 * 100%);
+  img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+.bio__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.bio__title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #333;
+}
+.bio__text {
+  text-align: center;
+  line-height: 1.6;
+  color: #666;
+}

@@ -1,0 +1,79 @@
+/* import files to make the code cleaner */
+@import url("null.css");
+@import url("bio.css");
+/* functions as an example calc(1540 / 16 * 1rem)- trnsform px to rem */
+/* create general style for container, this structure [class*="__container"] 
+means that the style will be active only with html element which contains __container in class name,
+structure min-width and margin:0 auto is used to center the container */
+.container,
+[class*="__container"] {
+  max-width: calc(1540 / 16 * 1rem);
+  margin: 0 auto;
+  box-sizing: content-box;
+  padding: 0 calc(15 / 16 * 1rem);
+}
+/* this structure help us to center the container
+ and make it responsive and move footer to the bottom of the page */
+.main-wrapper {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+
+  > main {
+    flex: 1 1 auto;
+  }
+  > * {
+    min-width: 0;
+  }
+}
+li {
+  list-style: none;
+}
+a {
+  text-decoration: none !important;
+  color: #000 !important;
+}
+
+nav {
+  background: #78f7fd !important;
+}
+
+body {
+  /* display: flex;
+  flex-direction: column; */
+  background: #fdc685 !important;
+  color: #000;
+}
+.wrapper {
+  display: flex;
+  gap: 10px;
+}
+.left-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.left-menu__list {
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  gap: 10px;
+}
+.left-menu__item {
+  padding: 10px;
+  white-space: nowrap;
+  border: 1px solid #78f7fd;
+}
+.left-menu__item:hover {
+  background: #78f7fd;
+}
+.card-wrapper {
+  padding: 10px;
+  box-shadow: 5px 5px 10px #ccc;
+  transition: all 0.3s ease 0s;
+  margin: 10px;
+}
+.card-wrapper:hover {
+  box-shadow: 5px 10px 15px #78f7fd;
+}
