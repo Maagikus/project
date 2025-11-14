@@ -1,0 +1,50 @@
+.header {
+  position: absolute;
+  width: 100%;
+  min-height: 70px;
+  top: 0;
+  left: 0;
+  z-index: 50;
+  background: #78f7fd;
+  /* transition: all 0.3s ease 0s; */
+}
+.header._header-scroll {
+  position: fixed;
+  top: -200%;
+  /* background-color: rgba(0, 0, 0, 0.8); */
+}
+
+.header._header-show {
+  top: 0;
+  -webkit-transition: top 0.3s ease 0s;
+  -o-transition: top 0.3s ease 0s;
+  transition: top 0.3s ease 0s;
+}
+
+.header__container {
+  display: flex;
+  align-items: center;
+}
+.header__menu {
+}
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 0px 20px 0px;
+}
+.header__logo {
+  font-weight: bold;
+  font-size: 24px;
+}
+.menu__body {
+}
+.menu__list {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.menu__item {
+}
+.menu__link {
+}

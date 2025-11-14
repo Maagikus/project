@@ -6,125 +6,149 @@
 	<title>Biographie</title>
 	<link rel="icon" type="image/png" href="../images/favicon.png" />
 	<link rel="stylesheet" href="../css/index.css">
-	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
 </head>
 
 <body>
 	<div class="main-wrapper">
-		<header>
-			<nav class="navbar sticky-top navbar-expand-lg navbar-light">
-				<div class="container-fluid">
-					<a class="navbar-brand" href="../index.html">Accueil</a>
-					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Переключатель навигации">
-						<span class="navbar-toggler-icon"></span>
-					</button>
-					<div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-						<div class="navbar-nav">
-							<a class="nav-link" href="travaux.html" title="Aller dans les travaux">Travaux</a>
-							<a class="nav-link" href="quiz.html" title="Aller dans une quiz">Quiz</a>
+		<header class="header" data-scroll-show>
+			<div class="header__container">
+				<div class="header__menu menu">
+					<a href="../index.html" class="header__logo">Accueil</a>
+					<nav class="menu__body">
+						<ul class="menu__list">
+							<li class="menu__item"><a href="travaux.html" title="Aller dans les travaux" class="menu__link">Travaux</a></li>
+							<li class="menu__item"><a href="quiz.html" title="Aller dans une quiz" class="menu__link">Quiz</a></li>
+						</ul>
+					</nav>
+				</div>
+				<!-- <nav class="navbar sticky-top navbar-expand-lg navbar-light">
+					<div class="container-fluid">
+						<a class="navbar-brand" href="../index.html">Accueil</a>
+						<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Переключатель навигации">
+							<span class="navbar-toggler-icon"></span>
+						</button>
+						<div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+							<div class="navbar-nav">
+								<a class="nav-link" href="travaux.html" title="Aller dans les travaux">Travaux</a>
+								<a class="nav-link" href="quiz.html" title="Aller dans une quiz">Quiz</a>
+							</div>
 						</div>
 					</div>
-				</div>
-			</nav>
-			<h1 class="display-1 text-center">Yann LeCun - Biographie</h1>
+				</nav> -->
+			</div>
 		</header>
 		<main>
 			<!--Add container to controll content width -->
-			<div class="page__container">
-				<div class="wrapper">
-					<aside class="left-menu">
-						<h2>Sections:</h2>
-						<ul class="left-menu__list">
-							<li class="left-menu__item"><a href="#enfance" class="left-menu__link">Enfance et formation</a></li>
-							<li class="left-menu__item"><a href="#perso" class="left-menu__link">Vie personnelle</a></li>
-							<li class="left-menu__item"><a href="#carriere" class="left-menu__link">Carrière académique</a></li>
-							<li class="left-menu__item"><a href="#reconnaissance" class="left-menu__link">Reconnaissance</a></li>
-						</ul>
-					</aside>
-					<section class="bio">
-						<!-- create your card using bem methodology -->
-						<div class="bio__wrapper">
-							<!-- used semantic tag ul and li because it is a list of cards -->
-							<ul class="bio__list">
-								<li class="bio__item">
-									<div class="bio__image">
-										<img src="../images/family.jpg" alt="Yann LeCun and his wife with the friends" />
-									</div>
-									<!-- create container for content -->
-									<div class="bio__content">
-										<div class="bio__title">Vie personnelle</div>
-										<div class="bio__text"> En dehors de son travail, Yann LeCun est un homme curieux et ouvert. Il est marié et père de deux enfants. Il partage souvent sa passion pour la musique, la randonnée et la photographie. Très actif sur les réseaux sociaux, il échange avec la communauté scientifique du monde entier pour vulgariser l’intelligence artificielle. </div>
-									</div>
-								</li>
-							</ul>
-						</div>
-						<div class="card mb-3 card-wrapper">
-							<div class="row g-0">
-								<div class="col-md-4">
-									<img src="../images/family.jpg" alt="Yann LeCun and his wife with the friends" style="width: 15rem; height: 15rem;" class="img-fluid rounded-start" />
-								</div>
-								<div class="col-md-8">
-									<div class="card-body text-center">
-										<div id="perso">
-											<h2 class="card-title">Vie personnelle</h2>
-											<p class="card-text"> En dehors de son travail, Yann LeCun est un homme curieux et ouvert. Il est marié et père de deux enfants. Il partage souvent sa passion pour la musique, la randonnée et la photographie. Très actif sur les réseaux sociaux, il échange avec la communauté scientifique du monde entier pour vulgariser l’intelligence artificielle. </p>
+			<section class="bio">
+				<div class="bio__container">
+					<div class="bio__wrapper">
+						<h2 class="bio__title title">Yann LeCun - Biographie</h2>
+						<div class="bio__content content-bio">
+							<aside class="content-bio__aside  left-menu">
+								<h2 class="left-menu__title">Sections:</h2>
+								<ul class="left-menu__list">
+									<li class="left-menu__item"><a data-goto="#enfance" href="#enfance" class="left-menu__link">Enfance et formation</a></li>
+									<li class="left-menu__item"><a data-goto="#perso" href="#perso" class="left-menu__link">Vie personnelle</a></li>
+									<li class="left-menu__item"><a data-goto="#carriere" href="#carriere" class="left-menu__link">Carrière académique</a></li>
+									<li class="left-menu__item"><a data-goto="#reconnaissance" href="#reconnaissance" class="left-menu__link">Reconnaissance</a></li>
+								</ul>
+							</aside>
+							<article class="content-bio__article">
+								<!-- create your card using bem methodology -->
+								<!-- used semantic tag ul and li because it is a list of cards -->
+								<ul class="content-bio__list">
+									<li id="enfance" class="content-bio__item">
+										<div class="content-bio__image">
+											<img src="../images/family.jpg" alt="Yann LeCun and his wife with the friends" />
 										</div>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="card mb-3 card-wrapper">
-							<div class="row g-0">
-								<div class="col-md-4">
-									<img src="../images/yann_face2.jpeg" class="img-fluid rounded-start" alt="Yann LeCun young" style="width: 15rem; height: 15rem;" />
-								</div>
-								<div class="col-md-8">
-									<div class="card-body text-center">
-										<div id="enfance">
-											<h2 class="card-title">Enfance et formation</h2>
-											<p class="card-text">
-												<strong>Yann LeCun</strong> est né <em>le 8 juillet 1960</em> à <em>Soisy-sous-Montmorency, en France</em>. Passionné depuis son enfance par les sciences et l’électronique, il s’intéresse très tôt à la manière dont les machines peuvent apprendre. Après des études à l’Université Pierre et Marie Curie, il obtient son doctorat à l’Université Paris-Saclay, en travaillant sur la reconnaissance automatique de l’écriture manuscrite.
-											</p>
+										<!-- create container for content -->
+										<div class="content-bio__content">
+											<h2 class="content-bio__title">Vie personnelle</h2>
+											<p class="content-bio__text"> En dehors de son travail, Yann LeCun est un homme curieux et ouvert. Il est marié et père de deux enfants. Il partage souvent sa passion pour la musique, la randonnée et la photographie. Très actif sur les réseaux sociaux, il échange avec la communauté scientifique du monde entier pour vulgariser l’intelligence artificielle. </p>
 										</div>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="card mb-3 card-wrapper">
-							<div class="row g-0">
-								<div class="col-md-4">
-									<img src="../images/Yann_uni.jpg" alt="Yann LeCun at the university" class="img-fluid rounded-start" style="width:15rem; hegiht:15rem;" />
-								</div>
-								<div class="col-md-8">
-									<div class="card-body text-center">
-										<div id="carriere">
-											<h2 class="card-title">Carrière académique</h2>
-											<p class="card-text"> Yann LeCun commence sa carrière dans les années 1980 au laboratoire AT&T Bell Labs, où il développe les premiers réseaux de neurones convolutifs (CNN). Il devient ensuite professeur à l’Université de New York (NYU), où il forme de nombreux chercheurs. En 2013, il rejoint Facebook pour fonder le département de recherche en intelligence artificielle (FAIR), qu’il dirige encore aujourd’hui. </p>
+									</li>
+									<li id="perso" class="content-bio__item">
+										<div class="content-bio__image">
+											<img src="../images/yann_face2.jpeg" alt="Yann LeCun and his wife with the friends" />
 										</div>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="card mb-3 card-wrapper">
-							<div class="row g-0">
-								<div class="col-md-4">
-									<img src="../images/Yann_face.jpg" alt="Yann LeCun now" class="img-fluid rounded-start" style="width: 15rem; height: 15rem;" />
-								</div>
-								<div class="col-md-8">
-									<div class="card-body text-center">
-										<div id="reconnaissance">
-											<h2 class="card-title">Reconnaissance</h2>
-											<p class="card-text"> Grâce à ses contributions majeures au deep learning, Yann LeCun reçoit en 2018 le prestigieux Prix Turing, considéré comme le “prix Nobel de l’informatique”. Il est également membre de l’Académie nationale des sciences des États-Unis. Ses travaux ont profondément influencé la vision moderne de l’intelligence artificielle. </p>
+										<!-- create container for content -->
+										<div class="content-bio__content">
+											<h2 class="content-bio__title">Enfance et formation</h2>
+											<p class="content-bio__text"><strong>Yann LeCun</strong> est né <em>le 8 juillet 1960</em> à <em>Soisy-sous-Montmorency, en France</em>. Passionné depuis son enfance par les sciences et l’électronique, il s’intéresse très tôt à la manière dont les machines peuvent apprendre. Après des études à l’Université Pierre et Marie Curie, il obtient son doctorat à l’Université Paris-Saclay, en travaillant sur la reconnaissance automatique de l’écriture manuscrite. </p>
 										</div>
-									</div>
-								</div>
-							</div>
+									</li>
+									<li id="carriere" class="content-bio__item">
+										<div class="content-bio__image">
+											<img src="../images/Yann_uni.jpg" alt="Yann LeCun and his wife with the friends" />
+										</div>
+										<!-- create container for content -->
+										<div class="content-bio__content">
+											<h2 class="content-bio__title">Carrière académique</h2>
+											<p class="content-bio__text"> Yann LeCun commence sa carrière dans les années 1980 au laboratoire AT&T Bell Labs, où il développe les premiers réseaux de neurones convolutifs (CNN). Il devient ensuite professeur à l’Université de New York (NYU), où il forme de nombreux chercheurs. En 2013, il rejoint Facebook pour fonder le département de recherche en intelligence artificielle (FAIR), qu’il dirige encore aujourd’hui.</p>
+										</div>
+									</li>
+									<li id="reconnaissance" class="content-bio__item">
+										<div class="content-bio__image">
+											<img src="../images/Yann_face.jpg" alt="Yann LeCun and his wife with the friends" />
+										</div>
+										<!-- create container for content -->
+										<div class="content-bio__content">
+											<h2 class="content-bio__title">Reconnaissance</h2>
+											<p class="content-bio__text">Grâce à ses contributions majeures au deep learning, Yann LeCun reçoit en 2018 le prestigieux Prix Turing, considéré comme le “prix Nobel de l’informatique”. Il est également membre de l’Académie nationale des sciences des États-Unis. Ses travaux ont profondément influencé la vision moderne de l’intelligence artificielle. </p>
+										</div>
+									</li>
+								</ul>
+								<!-- <div class="card mb-3 card-wrapper">
+																			<div class="row g-0">
+																				<div class="col-md-4">
+																					<img src="../images/yann_face2.jpeg" class="img-fluid rounded-start" alt="Yann LeCun young" style="width: 15rem; height: 15rem;" />
+																				</div>
+																				<div class="col-md-8">
+																					<div class="card-body text-center">
+																						<div id="enfance">
+																							<h2 class="card-title">Enfance et formation</h2>
+																							<p class="card-text">
+																							</p>
+																						</div>
+																					</div>
+																				</div>
+																			</div>
+																		</div>
+																		<div class="card mb-3 card-wrapper">
+																			<div class="row g-0">
+																				<div class="col-md-4">
+																					<img src="../images/Yann_uni.jpg" alt="Yann LeCun at the university" class="img-fluid rounded-start" style="width:15rem; hegiht:15rem;" />
+																				</div>
+																				<div class="col-md-8">
+																					<div class="card-body text-center">
+																						<div id="carriere">
+																							<h2 class="card-title">Carrière académique</h2>
+																							<p class="card-text"> </p>
+																						</div>
+																					</div>
+																				</div>
+																			</div>
+																		</div>
+																		<div class="card mb-3 card-wrapper">
+																			<div class="row g-0">
+																				<div class="col-md-4">
+																					<img src="../images/Yann_face.jpg" alt="Yann LeCun now" class="img-fluid rounded-start" style="width: 15rem; height: 15rem;" />
+																				</div>
+																				<div class="col-md-8">
+																					<div class="card-body text-center">
+																						<div id="reconnaissance">
+																							<h2 class="card-title">Reconnaissance</h2>
+																							<p class="card-text"> </p>
+																						</div>
+																					</div>
+																				</div>
+																			</div>
+																		</div> -->
+							</article>
 						</div>
-					</section>
+					</div>
 				</div>
-			</div>
-			<hr />
+			</section>
 		</main>
 		<footer>
 			<div class="card text-center card-wrapper">
@@ -139,6 +163,7 @@
 			</div>
 		</footer>
 	</div>
+	<script src="../js/index.js"></script>
 </body>
 
 </html>
